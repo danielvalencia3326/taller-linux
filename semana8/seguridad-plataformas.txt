@@ -1,0 +1,14 @@
+1. Proteger contraseñas y no compartir credenciales.
+   Porque si alguien más tiene tu clave, puede hacerse pasar por ti sin autorización.
+
+2. Mantener el software actualizado.
+   Porque las versiones viejas tienen fallos de seguridad que ya fueron corregidos en versiones nuevas.
+
+3. Aplicar el principio de mínimo privilegio (solo los permisos necesarios, evitar 777).
+   Porque dar permisos de más (como 777) permite que cualquiera modifique o borre archivos importantes.
+
+4. Registrar accesos mediante logs para diagnosticar fallas o accesos no autorizados.
+   Porque los logs son el registro de lo que pasó en el sistema; sin ellos no sabrías quién entró ni qué hizo.
+
+5. No exponer datos personales en mensajes públicos ni en URLs.
+   Porque publicar correos, cédulas o teléfonos en un lugar visible permite que otros los usen para acosar o estafar.

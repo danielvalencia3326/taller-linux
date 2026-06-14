@@ -1,0 +1,9 @@
+Comando uname -a: Muestra toda la información del kernel: nombre del sistema, nombre del host, versión del kernel, fecha de compilación, arquitectura (x86_64, etc.) y tipo de sistema operativo.
+
+Comando whoami: Muestra el nombre del usuario actual que está ejecutando la terminal.
+
+Utilidad para administrar un servidor:
+- Conocer la versión del kernel ayuda a saber si hace falta actualizar por seguridad.
+- Saber la arquitectura (32/64 bits) permite instalar el software compatible.
+- Identificar el usuario activo evita hacer cambios con permisos incorrectos.
+- Ayuda a auditar quién ejecuta comandos en el servidor.

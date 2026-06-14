@@ -1,0 +1,15 @@
+Pregunta 1: ¿Qué es un sistema operativo?
+Respuesta: B. El software que administra el hardware y permite ejecutar programas
+Justificación: Un sistema operativo es el software base que gestiona los recursos del hardware y permite ejecutar otros programas. Sin él, el computador no funciona.
+
+Pregunta 2: ¿Cuál de los siguientes es un sistema operativo de código abierto?
+Respuesta: A. Ubuntu
+Justificación: Ubuntu es una distribución Linux de código abierto. Windows es privativo, iOS también privativo y Chrome es un navegador, no un sistema operativo.
+
+Pregunta 3: ¿Qué es la terminal en un sistema Linux?
+Respuesta: B. Una interfaz que permite ejecutar comandos directamente en el sistema
+Justificación: La terminal (o consola) es una interfaz de texto que recibe comandos escritos por el usuario y los ejecuta, ideal para administración y programación.
+
+Pregunta 4: ¿Cuál de las siguientes prácticas mejora la seguridad digital?
+Respuesta: B. Usar contraseñas fuertes y proteger credenciales
+Justificación: Las contraseñas fuertes y la protección de credenciales evitan accesos no autorizados. Las otras opciones (compartir claves, guardarlas en público o desactivar controles) son riesgosas.
